@@ -12,3 +12,4 @@ MaxMapPoolSize=50
 EnforcerHeartbeatBanEnabled=False
 EnforcerMaxInvalidTickets=4
 BulletLifespan=15
+KickForInvalidCosmetic=True
